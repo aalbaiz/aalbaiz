@@ -23,10 +23,19 @@ I am a Computer Science & Engineering PhD Researcher and Technical Leader with o
 ---
 
 ### 📚 Publications & Research
-* 📄 **PhD Research Abstract** — Presented and published in the [ACM Digital Library](https://dl.acm.org/doi/10.1145/3736425.3772197) (Pre-graduation milestone).
-* 📝 **Published IEEE Conference Papers** — Full-length research papers on Edge AI and anomaly detection. 
-  👉 View full text on my [arXiv Author Page](https://arxiv.org/a/albaiz_a_1.html).
 
+* 📄 **Peer-Reviewed Journal Publication (Springer Nature)**
+  * [A Distributed Internet of Learning (DIoL) Framework for TinyML-Based Embedded Anomaly Detection in Power Monitoring Systems](https://doi.org/10.1007/s41635-026-00202-3) — Journal of Hardware and Systems Security, 2026 (Open Access).
+
+* 📝 **Peer-Reviewed IEEE Conference Papers**
+  * [K-Means Based TinyML Anomaly Detection and Distributed Model Reuse via the Distributed Internet of Learning (DIoL)](https://doi.org/10.1109/SATC69565.2026.11542487) — IEEE SATC 2026 (Award-Winning Presentation).
+  * [Fully Autonomous Z-Score-Based TinyML Anomaly Detection on Resource-Constrained MCUs Using Power Side-Channel Data](https://doi.org/10.1109/SATC69565.2026.11542250) — IEEE SATC 2026.
+
+* 📄 **ACM PhD Forum Research Abstract**
+  * Presented and published in the [ACM Digital Library](https://doi.org/10.1145/3736425.3772197) — ACM BuildSys 2025.
+
+* 🔬 **Research Preprints**
+  * View available preprints on my [arXiv Author Page](https://arxiv.org/a/albaiz_a_1.html).
 ---
 
 ### 🌐 Academic Identifiers
